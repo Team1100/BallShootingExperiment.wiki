@@ -13,7 +13,7 @@ Welcome to the BallshootingExperiment wiki. This repository is for testing the b
 
 ## Subsystems ##
 1. [[Subsystem: Shooter]]
-2. [[Subsystem: Piston]]
+1. [[Subsystem: Piston]]
 
 
 ## Commands ##
